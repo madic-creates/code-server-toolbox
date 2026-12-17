@@ -1,4 +1,4 @@
-FROM codercom/code-server:4.150.0
+FROM codercom/code-server:4.151.0
 
 # renovate: datasource=github-releases depName=getsops/sops
 ARG SOPS_VERSION=v3.12.2
